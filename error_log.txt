@@ -1,0 +1,2 @@
+[2025-12-09 09:50:46] REGISTER ERROR: Account already registered. | Email: junhong@example.com
+[2025-12-09 09:51:31] REGISTER ERROR: Account already registered. | Email: admin@example.com
